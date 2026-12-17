@@ -1,0 +1,15 @@
+{
+  "name": "omniroute-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OpenAI-compatible API routing gateway",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
